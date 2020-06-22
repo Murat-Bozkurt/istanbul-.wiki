@@ -1,2 +1,0 @@
-Bugün günlerden ne 
-
